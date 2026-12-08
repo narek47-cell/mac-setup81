@@ -1,0 +1,6 @@
+[user]
+	name = Narek Christiansen
+	email = narek47-cell@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
